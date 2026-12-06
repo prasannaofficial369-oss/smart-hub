@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F2F5FA</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="hero_bg">#111C3A</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+
+    <color name="accent_motion">#2563EB</color>
+    <color name="accent_proximity">#7C3AED</color>
+    <color name="accent_light">#D97706</color>
+    <color name="accent_battery">#059669</color>
+    <color name="accent_stop">#DC2626</color>
+    <color name="status_idle">#94A3B8</color>
+    <color name="status_active">#10B981</color>
+</resources>
