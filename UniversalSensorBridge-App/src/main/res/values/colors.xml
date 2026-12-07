@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#EEF2F6</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="card_stroke">#DCE3EC</color>
+    <color name="hero_bg">#0B132B</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="accent_primary">#0284C7</color>
+    <color name="accent_teal">#0D9488</color>
+    <color name="accent_stop">#DC2626</color>
+    <color name="status_idle">#64748B</color>
+    <color name="status_connected">#10B981</color>
+</resources>

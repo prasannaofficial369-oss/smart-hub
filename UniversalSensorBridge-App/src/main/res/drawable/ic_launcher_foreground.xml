@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bridge Nodes (Phone <-> Laptop) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M34,54m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M74,54m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <!-- Two-way Bridge Arrows -->
+    <path
+        android:pathData="M43,48 L65,48 M60,43 L66,48 L60,53"
+        android:strokeWidth="3.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M65,60 L43,60 M48,55 L42,60 L48,65"
+        android:strokeWidth="3.6"
+        android:strokeColor="#A7F3D0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
